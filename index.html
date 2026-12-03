@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="bn">
 <head>
@@ -7,92 +6,34 @@
 <title>Ludo Battle Tournament</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#10152d;color:white}
-header{background:linear-gradient(120deg,#ff512f,#dd2476);padding:28px 15px;text-align:center}
-header h1{font-size:32px;margin:5px}
+body{margin:0;background:#10152b;color:white;font-family:Arial,sans-serif}
+header{text-align:center;padding:30px 15px;background:linear-gradient(135deg,#7b2ff7,#f107a3)}
+header h1{font-size:30px;margin:5px}
 header p{margin:8px}
 main{max-width:600px;margin:20px auto;padding:15px}
-.card{background:#20294b;border-radius:16px;padding:20px;margin-bottom:18px;box-shadow:0 5px 18px #0005}
+.card{background:#202945;padding:20px;border-radius:15px;margin-bottom:18px;box-shadow:0 4px 15px #0005}
 h2{color:#ffd54a;margin-top:0}
-.info{display:flex;justify-content:space-between;border-bottom:1px solid #ffffff25;padding:12px 0}
+.info{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid #ffffff22}
 .price{color:#4cff9a;font-size:23px;font-weight:bold}
-button{border:0;border-radius:10px;padding:13px;font-size:16px;font-weight:bold;cursor:pointer}
-.join{background:#ffd43b;color:#222;width:100%}
-input,select{width:100%;padding:13px;margin:7px 0 14px;border-radius:9px;border:0;font-size:16px}
-.pay{background:#087e52;color:white;width:100%;margin:5px 0}
-.nagad{background:#ed174c;color:white;width:100%;margin:5px 0}
-.whatsapp{background:#20c968;color:white;width:100%}
-.small{color:#cbd2e8;font-size:13px;line-height:1.6}
-footer{text-align:center;color:#aab2d0;padding:20px}
+input{width:100%;padding:13px;margin:8px 0;border:0;border-radius:8px;font-size:16px}
+button{width:100%;padding:14px;background:#12b76a;color:white;border:0;border-radius:9px;font-size:17px;font-weight:bold;margin-top:10px}
+.pay{background:#e2136e}
+.nagad{background:#ed8b16}
+.whatsapp{background:#20bd68}
+small{color:#c9d1e5}
+footer{text-align:center;padding:25px;color:#aaa}
 </style>
 </head>
 <body>
 <header>
-<h1>🎲 LUDO BATTLE</h1>
-<p>বাংলাদেশের মজার লুডু টুর্নামেন্ট</p>
+<h1>🎮 LUDO BATTLE</h1>
+<p>🏆 Tournament Championship</p>
+<p>খেলুন • জিতুন • পুরস্কার নিন</p>
 </header>
 
 <main>
 <div class="card">
-<h2>🏆 টুর্নামেন্ট তথ্য</h2>
-<div class="info"><span>এন্ট্রি ফি</span><b class="price">৳৫০</b></div>
-<div class="info"><span>পুরস্কার</span><b>বিজয়ী পাবে সম্পূর্ণ পুরস্কার</b></div>
-<div class="info"><span>গেম</span><b>Ludo</b></div>
-</div>
-
-<div class="card">
-<h2>💳 পেমেন্ট করুন</h2>
-<p>বিকাশ (Personal)</p>
-<div class="info"><b>01785437745</b><button onclick="copyNumber('01785437745')">কপি</button></div>
-<button class="pay" onclick="copyNumber('01785437745')">বিকাশ নম্বর কপি</button>
-
-<p>নগদ (Personal)</p>
-<div class="info"><b>01778929692</b><button onclick="copyNumber('01778929692')">কপি</button></div>
-<button class="nagad" onclick="copyNumber('01778929692')">নগদ নম্বর কপি</button>
-<p class="small">Send Money করে ৳৫০ পাঠান। এরপর নিচের ফর্মে আপনার তথ্য ও Transaction ID দিন। পেমেন্ট হাতে যাচাই করার পর এন্ট্রি নিশ্চিত হবে।</p>
-</div>
-
-<div class="card">
-<h2>📝 টুর্নামেন্টে যোগ দিন</h2>
-<form id="joinForm">
-<label>আপনার নাম</label>
-<input id="name" required placeholder="আপনার নাম লিখুন">
-<label>মোবাইল নম্বর</label>
-<input id="phone" required type="tel" placeholder="আপনার মোবাইল নম্বর">
-<label>পেমেন্ট মাধ্যম</label>
-<select id="method">
-<option>bKash</option>
-<option>Nagad</option>
-</select>
-<label>Transaction ID</label>
-<input id="trx" required placeholder="Transaction ID লিখুন">
-<button class="join" type="submit">তথ্য WhatsApp-এ পাঠান</button>
-</form>
-</div>
-
-<div class="card">
-<h2>📞 WhatsApp Support</h2>
-<p>সাহায্যের জন্য আমাদের WhatsApp-এ যোগাযোগ করুন।</p>
-<button class="whatsapp" onclick="window.open('https://wa.me/8801778929692','_blank')">WhatsApp Support</button>
-</div>
-<p class="small">নোট: পেমেন্ট যাচাই ম্যানুয়ালি করা হবে। এই ওয়েবসাইট নিজে থেকে পেমেন্ট গ্রহণ বা যাচাই করে না।</p>
-</main>
-
-<footer>© 2026 Ludo Battle Tournament</footer>
-
-<script>
-function copyNumber(number){
-navigator.clipboard.writeText(number).then(()=>alert("নম্বর কপি হয়েছে"));
-}
-document.getElementById("joinForm").addEventListener("submit",function(e){
-e.preventDefault();
-let name=document.getElementById("name").value;
-let phone=document.getElementById("phone").value;
-let method=document.getElementById("method").value;
-let trx=document.getElementById("trx").value;
-let msg="Ludo Battle Tournament Entry%0Aনাম: "+encodeURIComponent(name)+"%0Aমোবাইল: "+encodeURIComponent(phone)+"%0Aপেমেন্ট: "+encodeURIComponent(method)+"%0ATransaction ID: "+encodeURIComponent(trx);
-window.open("https://wa.me/8801778929692?text="+msg,"_blank");
-});
-</script>
-</body>
-</html>
+<h2>🏆 Tournament Details</h2>
+<div class="info"><span>Entry Fee</span><b class="price">৳৫০</b></div>
+<div class="info"><span>Winner Prize</span><b>পুরো পুরস্কার</b></div>
+<div class="
